@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viña 2027 | El Festival Latino Más Grande del Mundo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN FIJA -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="brand">VIÑA <span>27</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#historia">El Festival</a>
+        <a href="#escenario">Quinta Vergara</a>
+        <a href="#animadores">Animadores</a>
+        <a href="#gaviotas">Gaviotas</a>
+        <a href="#fechas">Fechas</a>
+        <a href="#parrilla">Parrilla 2027</a>
+        <a href="#quiz" class="btn-nav">Desafío Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA / HERO -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Edición N° 66 • Viña del Mar, Chile</span>
+        <img src="assets/vina-foto-1.jpeg" alt="Logo Oficial Viña 27" class="hero-logo-img" />
+        <h1>El Festival Latino Más Grande del Mundo</h1>
+        <p class="hero-lead">
+          Desde 1960, cada febrero la Quinta Vergara se convierte en el epicentro mundial de la música, el humor y la emoción frente al temido "Monstruo".
+        </p>
+        <div class="hero-actions">
+          <a href="#parrilla" class="btn btn-primary">Ver Parrilla 2027</a>
+          <a href="#quiz" class="btn btn-secondary">Jugar Trivia Viña</a>
+        </div>
+      </div>
+
+      <!-- VIDEO PRESENTACIÓN + SVG ANIMADO -->
+      <div class="hero-media">
+        <div class="video-card">
+          <div class="video-label">▶ Cápsula de Presentación</div>
+          <video controls poster="assets/vina-foto-1.jpeg" preload="metadata">
+            <source src="assets/video-presentacion.mp4" type="video/mp4" />
+            Tu navegador no soporta la reproducción de video HTML5.
+          </video>
+        </div>
+
+        <!-- ILUSTRACIÓN SVG ANIMADA -->
+        <div class="svg-stage-box" aria-label="Ilustración animada de concierto">
+          <svg viewBox="0 0 500 320" xmlns="http://www.w3.org/2000/svg" class="festival-svg">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1e1b4b"/>
+                <stop offset="100%" stop-color="#312e81"/>
+              </linearGradient>
+              <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="500" height="320" rx="18" fill="url(#skyGrad)"/>
+            <!-- Haces de luz animados -->
+            <polygon class="light-beam beam-left" points="140,70 40,260 210,260" fill="url(#beamGrad)"/>
+            <polygon class="light-beam beam-right" points="360,70 290,260 460,260" fill="url(#beamGrad)"/>
+            <!-- Estructura Escenario -->
+            <polygon points="90,70 250,25 410,70" fill="#10b981"/>
+            <rect x="90" y="70" width="320" height="16" fill="#059669"/>
+            <rect x="135" y="18" width="230" height="28" rx="6" fill="#6366f1"/>
+            <text x="250" y="37" text-anchor="middle" fill="#ffffff" font-family="Montserrat, sans-serif" font-weight="900" font-size="14">QUINTA VERGARA 2027</text>
+            <!-- Pantalla central -->
+            <rect x="165" y="102" width="170" height="82" rx="6" fill="#e0e7ff"/>
+            <!-- Ondas de sonido animadas -->
+            <g class="equalizer" fill="#7c3aed">
+              <rect class="bar b1" x="195" y="130" width="10" height="35" rx="4"/>
+              <rect class="bar b2" x="215" y="118" width="10" height="47" rx="4"/>
+              <rect class="bar b3" x="235" y="125" width="10" height="40" rx="4"/>
+              <rect class="bar b4" x="255" y="114" width="10" height="51" rx="4"/>
+              <rect class="bar b5" x="275" y="128" width="10" height="37" rx="4"/>
+              <rect class="bar b6" x="295" y="120" width="10" height="45" rx="4"/>
+            </g>
+            <!-- Torres de parlantes -->
+            <rect x="95" y="100" width="52" height="110" rx="6" fill="#4f46e5"/>
+            <circle class="speaker-pulse" cx="121" cy="130" r="14" fill="#1e1b4b"/>
+            <circle class="speaker-pulse" cx="121" cy="175" r="18" fill="#1e1b4b"/>
+            <rect x="353" y="100" width="52" height="110" rx="6" fill="#4f46e5"/>
+            <circle class="speaker-pulse" cx="379" cy="130" r="14" fill="#1e1b4b"/>
+            <circle class="speaker-pulse" cx="379" cy="175" r="18" fill="#1e1b4b"/>
+            <!-- Base escenario -->
+            <rect x="75" y="210" width="350" height="22" rx="4" fill="#4338ca"/>
+            <!-- Césped -->
+            <ellipse cx="250" cy="285" rx="240" ry="52" fill="#34d399"/>
+            <!-- Siluetas del público saltando -->
+            <g class="crowd-bounce-1">
+              <circle cx="150" cy="242" r="9" fill="#fb7185"/>
+              <path d="M135,275 Q150,250 165,275" stroke="#fb7185" stroke-width="8" stroke-linecap="round" fill="none"/>
+              <path d="M142,258 L128,236 M158,258 L172,236" stroke="#fb7185" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <g class="crowd-bounce-2">
+              <circle cx="250" cy="236" r="10" fill="#fbbf24"/>
+              <path d="M233,273 Q250,245 267,273" stroke="#fbbf24" stroke-width="9" stroke-linecap="round" fill="none"/>
+              <path d="M240,254 L224,228 M260,254 L276,228" stroke="#fbbf24" stroke-width="5" stroke-linecap="round"/>
+            </g>
+            <g class="crowd-bounce-3">
+              <circle cx="350" cy="242" r="9" fill="#38bdf8"/>
+              <path d="M335,275 Q350,250 365,275" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" fill="none"/>
+              <path d="M342,258 L328,236 M358,258 L372,236" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 1: EL FESTIVAL DE VIÑA -->
+  <section id="historia" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">Más de seis décadas de historia</span>
+        <h2>El Latido Musical de Latinoamérica</h2>
+        <p class="subtitle">De una competencia local de compositores en 1960 al fenómeno televisivo y cultural que paraliza cada verano a todo un continente.</p>
+      </div>
+
+      <div class="cards-grid-3">
+        <article class="info-card">
+          <div class="card-icon">🎼</div>
+          <h3>Competencias Oficiales</h3>
+          <p>El corazón institucional del certamen reside en la <strong>Competencia Internacional</strong> y la <strong>Competencia Folclórica</strong>, donde autores de diversos países presentan canciones inéditas ante un jurado especializado por la codiciada Gaviota de Plata y un premio en dinero.</p>
+        </article>
+
+        <article class="info-card highlight-card">
+          <div class="card-icon">👹</div>
+          <h3>El Poder de "El Monstruo"</h3>
+          <p>El público de la Quinta Vergara es famoso por ser exigente e impredecible. Tiene la facultad absoluta de consagrar carreras con ovaciones o sepultarlas bajo pifias, exigiendo en vivo las Gaviotas de Plata y Oro cuando queda satisfecho.</p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">🎤</div>
+          <h3>La Prueba del Humor y Leyendas</h3>
+          <p>Los comediantes enfrentan la prueba más tensa tras el show de apertura. Por este escenario han desfilado leyendas como Julio Iglesias, Luis Miguel, Soda Stereo, Elton John, Sting y Backstreet Boys, consolidando el gran rito estival tras la Gala inaugural.</p>
+        </article>
+      </div>
+
+      <details class="read-more-box">
+        <summary>Leer crónica completa sobre el origen e impacto cultural del festival</summary>
+        <div class="read-more-content">
+          <p>El Festival Internacional de la Canción de Viña del Mar es el certamen musical más importante y longevo de América Latina. Celebrado cada febrero desde 1960 en el emblemático anfiteatro de la Quinta Vergara, en Chile, este evento marca el cierre tradicional de la temporada estival. A lo largo de más de seis décadas, ha evolucionado de ser una competencia local de compositores a convertirse en un fenómeno televisivo y cultural de alcance global, transmitido en vivo a millones de hogares en todo el continente.</p>
+          <p>Hoy, el Festival de Viña del Mar trasciende lo estrictamente musical para funcionar como un rito social y mediático en Chile. Su impacto abarca desde la tradicional Gala inaugural —que paraliza la atención de la industria de la moda y el entretenimiento— hasta un fuerte impulso al turismo y la economía local de la Región de Valparaíso, reafirmando cada verano su estatus como la gran fiesta de la cultura popular chilena.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 2: ESCENARIO QUINTA VERGARA (COMPARACIÓN TRANSITORIA FOTO 7 vs FOTO 2) -->
+  <section id="escenario" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">De la madera al espectáculo LED</span>
+        <h2>Quinta Vergara: Ayer y Hoy</h2>
+        <p class="subtitle">Desliza el control sobre la imagen para viajar en el tiempo: desde la histórica Concha Acústica hasta el coloso semicircular de 15.000 espectadores.</p>
+      </div>
+
+      <!-- COMPARADOR INTERACTIVO DE IMÁGENES -->
+      <div class="comparison-wrapper">
+        <div class="comparison-container" id="comparisonBox">
+          <!-- Imagen Actual (Fondo - Foto 2) -->
+          <img src="assets/vina-foto-2.jpeg" alt="Escenario actual Quinta Vergara con pantallas LED" class="comp-img comp-after" />
+          <span class="comp-badge badge-after">Actualidad (2002 - Hoy)</span>
+
+          <!-- Imagen Antigua (Recortable - Foto 7) -->
+          <div class="comp-before-wrapper" id="compBefore">
+            <img src="assets/vina-foto-7.png" alt="Antiguo escenario Quinta Vergara en blanco y negro" class="comp-img comp-before" />
+            <span class="comp-badge badge-before">Inicios / Concha Acústica</span>
+          </div>
+
+          <!-- Línea divisoria -->
+          <div class="comp-slider-line" id="compLine">
+            <div class="comp-slider-handle">⇄</div>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="comp-range" id="compRange" aria-label="Comparar escenario antiguo y actual" />
+        </div>
+        <p class="caption-note">Arrastra la barra central hacia la izquierda o derecha para comparar la evolución arquitectónica.</p>
+      </div>
+
+      <div class="two-col-info">
+        <div class="text-block">
+          <h3>Evolución Arquitectónica</h3>
+          <p>En febrero de <strong>1960</strong> todo comenzó con una simple tarima de madera junto al Palacio Vergara, con público sentado en sillas o en los cerros. En <strong>1967</strong> se inauguró la recordada <strong>"Concha Acústica"</strong> de madera y acero con forma de gaviota en vuelo, ícono por más de treinta años.</p>
+          <p>Demolida en 2001 por el desgaste técnico, dio paso en <strong>2002</strong> al anfiteatro actual de concreto para <strong>15.000 personas</strong>, famoso por su gran arco semicircular iluminado y gigantescas pantallas LED.</p>
+        </div>
+
+        <div class="sectors-card">
+          <h3>Localidades del Anfiteatro</h3>
+          <ul class="sector-list">
+            <li><span class="dot palco"></span><strong>Palco:</strong> Justo frente al escenario, la zona más cercana y exclusiva.</li>
+            <li><span class="dot platea"></span><strong>Plateas (Preferencial, Premium, Golden y General):</strong> Vista cómoda, curva y directa hacia el show.</li>
+            <li><span class="dot galeria"></span><strong>Galería:</strong> En lo más alto del cerro; el sector popular, económico y ruidoso donde nace la fuerza del "Monstruo".</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 3: ANIMADORES DEL FESTIVAL (FOTO 3) -->
+  <section id="animadores" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">Carisma y oficio sobre el escenario</span>
+        <h2>Las Voces que Domaron al Monstruo</h2>
+        <p class="subtitle">Karen Doggenweiler y Rafael Araneda lideran Viña 2027, continuando una tradición que evolucionó desde los locutores radiales hasta las duplas paritarias.</p>
+      </div>
+
+      <div class="split-feature">
+        <div class="feature-image">
+          <img src="assets/vina-foto-3.jpeg" alt="Karen Doggenweiler y Rafael Araneda - Animadores Viña 2027" />
+          <div class="img-caption">Dupla oficial Viña 2027: Karen Doggenweiler y Rafael Araneda (11ª edición).</div>
+        </div>
+
+        <div class="feature-content">
+          <h3>La Dupla de Viña 2027</h3>
+          <p>En esta edición número 66, <strong>Karen Doggenweiler</strong> y <strong>Rafael Araneda</strong> —quien suma su undécima vez animando el certamen— proyectan cercanía, elegancia y energía para conectar tanto con la Quinta Vergara como con millones de televidentes.</p>
+
+          <div class="timeline-mini">
+            <div class="t-item">
+              <span class="t-year">1960 - 1966</span>
+              <p><strong>Era Radial:</strong> Locutores sobrios encabezados por Ricardo García, Carlos de la Sotta y Raúl Matas.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-year">1967</span>
+              <p><strong>Hito Femenino:</strong> La modelo <strong>Laura Gudack</strong> hace historia como la primera mujer en la conducción.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-year">1976 - 2004</span>
+              <p><strong>Era Vodanovic (29 años):</strong> Tras César Antonio Santis, Antonio Vodanovic marca época junto a figuras como Paulina Nin, Pamela Hodar, Cecilia Bolocco y estrellas invitadas como Sofía Vergara.</p>
+            </div>
+            <div class="t-item">
+              <span class="t-year">2005 - Hoy</span>
+              <p><strong>Duplas Parejas:</strong> Igual protagonismo con parejas como Lagos-Tomicic, Camiroaga-Onetto, Araneda-De Moras y Cárcamo-Godoy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 4: PREMIOS GAVIOTAS (FOTO 4) -->
+  <section id="gaviotas" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">El trofeo más codiciado de América Latina</span>
+        <h2>Gaviotas: El Símbolo de la Gloria</h2>
+        <p class="subtitle">Nacida en 1969 para reemplazar a la Lira de Oro, esta escultura artesanal consagra a quienes conquistan el corazón de la Quinta Vergara.</p>
+      </div>
+
+      <div class="split-feature reverse">
+        <div class="feature-image">
+          <img src="assets/vina-foto-4.jpeg" alt="Trofeo Gaviota de Plata Festival de Viña" />
+          <div class="img-caption">Fabricadas artesanalmente en talleres chilenos con bronce bañado e incrustaciones brillantes.</div>
+        </div>
+
+        <div class="feature-content">
+          <div class="awards-stack">
+            <div class="award-card">
+              <h4>1. De la Lira de Oro a la Gaviota (1969)</h4>
+              <p>Entre 1960 y 1968 se entregaba la <strong>Lira de Oro</strong>. En 1969 el artista <strong>Claudio Di Girolamo</strong> diseñó la primera <strong>Gaviota de Plata</strong> como emblema costero de Viña del Mar y símbolo de libertad musical.</p>
+            </div>
+
+            <div class="award-card">
+              <h4>2. El Auge de las Antorchas (1983 - 2014)</h4>
+              <p>Originalmente la Gaviota era exclusiva para las competencias. Ante la presión del público por premiar a los invitados, nacieron la <strong>Antorcha de Plata (1983)</strong> y la <strong>Antorcha de Oro</strong>, eliminadas recién en 2015 para simplificar la premiación.</p>
+            </div>
+
+            <div class="award-card">
+              <h4>3. Gaviota de Plata y Gaviota de Oro</h4>
+              <p>Creada a fines de los años 90, la <strong>Gaviota de Oro</strong> junto a la de <strong>Plata</strong> son hoy los dos escalones oficiales del éxito que otorga el público tanto a competidores como a artistas invitados.</p>
+            </div>
+
+            <div class="award-card platinum">
+              <h4>4. La Exclusiva Gaviota de Platino</h4>
+              <p>Requiere decreto municipal y trayectoria histórica vinculada a Chile. Solo leyendas como <strong>Luis Miguel, Isabel Pantoja, Los Jaivas y Myriam Hernández</strong> la han recibido.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 5: FECHAS CONFIRMADAS (FOTO 5) -->
+  <section id="fechas" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">Calendario Oficial Verano 2027</span>
+        <h2>Seis Noches de Fiesta en Febrero</h2>
+        <p class="subtitle">La "semana festivalera" vuelve a marcar el cierre simbólico del verano chileno entre el 22 y el 27 de febrero de 2027.</p>
+      </div>
+
+      <div class="dates-grid">
+        <div class="poster-box">
+          <img src="assets/vina-foto-5.jpeg" alt="Fechas confirmadas Viña 2027: 22 al 27 de febrero" />
+        </div>
+
+        <div class="dates-details">
+          <!-- Contador regresivo dinámico -->
+          <div class="countdown-box">
+            <span class="cd-title">Cuenta regresiva para la Noche Inaugural (22 Feb 2027)</span>
+            <div class="countdown-timer" id="countdown">
+              <div><strong id="cd-days">--</strong><span>Días</span></div>
+              <div><strong id="cd-hours">--</strong><span>Horas</span></div>
+              <div><strong id="cd-mins">--</strong><span>Min</span></div>
+              <div><strong id="cd-secs">--</strong><span>Seg</span></div>
+            </div>
+          </div>
+
+          <div class="date-milestones">
+            <div class="milestone">
+              <span class="m-date">Viernes 19 de Febrero</span>
+              <h4>Gala Inaugural de Viña</h4>
+              <p>El puntapié inicial de la semana que paraliza a la industria de la moda y el entretenimiento.</p>
+            </div>
+            <div class="milestone">
+              <span class="m-date">Lunes 22 al Sábado 27 de Febrero</span>
+              <h4>6 Jornadas en la Quinta Vergara</h4>
+              <p>Formato ágil de lunes a sábado, manteniendo una tradición estival iniciada el 21 de febrero de 1960 y solo interrumpida en 2021 y 2022 por la pandemia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 6: PARRILLA COMPLETA (PLATO FUERTE - FOTO 6) -->
+  <section id="parrilla" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">El Plato Fuerte de la Edición 66</span>
+        <h2>Parrilla Oficial Viña 2027</h2>
+        <p class="subtitle">Baladas, rock chileno, K-pop, cumbia y música urbana se cruzan en seis noches diseñadas para todas las generaciones.</p>
+      </div>
+
+      <div class="lineup-showcase">
+        <div class="lineup-poster">
+          <img src="assets/vina-foto-6.jpeg" alt="Parrilla Completa Viña 2027" />
+        </div>
+
+        <div class="lineup-interactive">
+          <!-- Filtros por día -->
+          <div class="day-filters" id="dayFilters">
+            <button class="filter-btn active" data-day="all">Todos los días</button>
+            <button class="filter-btn" data-day="lun">Lun 22</button>
+            <button class="filter-btn" data-day="mar">Mar 23</button>
+            <button class="filter-btn" data-day="mie">Mié 24</button>
+            <button class="filter-btn" data-day="jue">Jue 25</button>
+            <button class="filter-btn" data-day="vie">Vie 26</button>
+            <button class="filter-btn" data-day="sab">Sáb 27</button>
+          </div>
+
+          <!-- Tarjetas por jornada -->
+          <div class="days-cards" id="daysContainer">
+            <div class="day-card" data-day="lun">
+              <div class="day-header"><span>Lunes 22 Feb</span><small>Apertura Romántica & Bailable</small></div>
+              <h4>Laura Pausini & Silvestre Dangond</h4>
+              <p>El romanticismo italiano abre la edición 66 junto al cierre vallenato y bailable desde Colombia. <em>+ Humor por confirmar.</em></p>
+            </div>
+
+            <div class="day-card" data-day="mar">
+              <div class="day-header"><span>Martes 23 Feb</span><small>Pop & Ritmo Urbano</small></div>
+              <h4>Reik & Farruko</h4>
+              <p>El pop mexicano de Reik se une a la potencia urbana de Farruko en la segunda noche. <em>+ Humor por confirmar.</em></p>
+            </div>
+
+            <div class="day-card pending" data-day="mie">
+              <div class="day-header"><span>Miércoles 24 Feb</span><small>Sorpresa en Camino</small></div>
+              <h4>Artistas por Confirmar</h4>
+              <p>Jornada mitad de semana a la espera del anuncio oficial de sus números musicales y de comedia.</p>
+            </div>
+
+            <div class="day-card" data-day="jue">
+              <div class="day-header"><span>Jueves 25 Feb</span><small>Noche de Música Chilena</small></div>
+              <h4>La Ley + Gondwana & Quique Neira</h4>
+              <p>Una velada histórica dedicada al talento nacional con el regreso del rock de La Ley y el reggae chileno.</p>
+            </div>
+
+            <div class="day-card" data-day="vie">
+              <div class="day-header"><span>Viernes 26 Feb</span><small>Balada Española & Fenómeno K-Pop</small></div>
+              <h4>Pablo Alborán & JIHYO</h4>
+              <p>Las baladas del español Pablo Alborán comparten escenario con el fenómeno global del K-pop representado por JIHYO.</p>
+            </div>
+
+            <div class="day-card" data-day="sab">
+              <div class="day-header"><span>Sábado 27 Feb</span><small>Gran Cierre de Fiesta</small></div>
+              <h4>Arcángel & Damas Gratis</h4>
+              <p>Clausura explosiva con el reggaetón de Arcángel y la cumbia villera de la banda argentina Damas Gratis.</p>
+            </div>
+          </div>
+
+          <!-- Hitos históricos de parrillas anteriores -->
+          <div class="history-strip">
+            <h4>Hitos que marcaron la historia de la parrilla:</h4>
+            <div class="chips">
+              <span>1982: The Police</span>
+              <span>1987: Soda Stereo</span>
+              <span>1996: Juan Gabriel (+3 hrs)</span>
+              <span>1997: Shakira & Celine Dion</span>
+              <span>2003: Los Prisioneros</span>
+              <span>2006: Daddy Yankee</span>
+              <span>2013: Elton John</span>
+              <span>2020: Mon Laferte</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECCIÓN 7: JUEGO INTERACTIVO DE TARJETAS (QUIZ) -->
+  <section id="quiz" class="section quiz-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="kicker">Pon a prueba lo que aprendiste</span>
+        <h2>Desafío del Monstruo: Trivia en Tarjetas</h2>
+        <p class="subtitle">Responde cada tarjeta y gírala para descubrir el dato histórico detrás de cada respuesta.</p>
+      </div>
+
+      <div class="quiz-wrapper">
+        <div class="quiz-status-bar">
+          <span id="quizProgress">Tarjeta 1 de 8</span>
+          <span id="quizScore">Puntaje: 0 pts</span>
+        </div>
+
+        <!-- Tarjeta giratoria 3D -->
+        <div class="flashcard-scene">
+          <div class="flashcard" id="flashcard">
+            <!-- Cara frontal: Pregunta -->
+            <div class="card-face card-front">
+              <span class="card-category" id="qCategory">Historia</span>
+              <h3 id="qText">Cargando pregunta...</h3>
+              <div class="options-grid" id="optionsGrid"></div>
+            </div>
+
+            <!-- Cara trasera: Explicación y siguiente -->
+            <div class="card-face card-back">
+              <div class="result-badge" id="resultBadge">¡Correcto!</div>
+              <h4 id="answerTitle">Respuesta</h4>
+              <p id="answerExplanation">Explicación...</p>
+              <button class="btn btn-primary" id="nextCardBtn">Siguiente Tarjeta →</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pantalla final del Quiz -->
+        <div class="quiz-final hidden" id="quizFinal">
+          <div class="trophy-anim">🏆</div>
+          <h3 id="finalRank">¡El Monstruo te entrega Gaviota de Oro!</h3>
+          <p id="finalSummary">Obtuviste 8 de 8 aciertos.</p>
+          <button class="btn btn-primary" id="restartQuizBtn">Volver a Jugar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Especial Festival Internacional de la Canción de Viña del Mar 2027</strong></p>
+      <p class="footer-sub">Proyecto web informativo e interactivo alojado en GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
